@@ -1,4 +1,4 @@
-\# Curso TMW Git \& GitHub 2026
+# Curso TMW Git \& GitHub 2026
 
 
 
@@ -10,7 +10,7 @@ Além disso, vamos trabalhar com GitFlow ao final do curso e Visual Studio Code.
 
 
 
-\## Fluxo de trabalho Git Local:
+## Fluxo de trabalho Git Local:
 
 1. git checkout -b <nova\_branch>
 2. cria ou atualiza arquivos
@@ -23,7 +23,7 @@ Além disso, vamos trabalhar com GitFlow ao final do curso e Visual Studio Code.
 
 
 
-\## Fluxo de trabalho GitHub <> Local (projeto próprio ou da sua empresa):
+## Fluxo de trabalho GitHub <> Local (projeto próprio ou da sua empresa):
 
 1. git clone <endereço do projeto>
 2. git checkout -b <nova\_branch>
@@ -40,7 +40,7 @@ Além disso, vamos trabalhar com GitFlow ao final do curso e Visual Studio Code.
 
 
 
-\## Fluxo de trabalho <> Local (projetos open-source):
+## Fluxo de trabalho <> Local (projetos open-source):
 
 1. Fork do projeto para o seu próprio GitHub
 2. git clone <endereço do projeto>
@@ -60,7 +60,7 @@ Além disso, vamos trabalhar com GitFlow ao final do curso e Visual Studio Code.
 
 
 
-\----
+----
 
 
 
