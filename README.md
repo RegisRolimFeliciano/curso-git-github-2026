@@ -42,7 +42,7 @@ Além disso, vamos trabalhar com GitFlow ao final do curso e Visual Studio Code.
 
 \## Fluxo de trabalho <> Local (projetos open-source):
 
-1. Fork do projeto
+1. Fork do projeto para o seu próprio GitHub
 2. git clone <endereço do projeto>
 3. git checkout -b <nova\_branch>
 4. alterações de arquivos
